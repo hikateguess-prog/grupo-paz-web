@@ -1,0 +1,5 @@
+GRUPO PAZ S.A.C. — WEBSITE
+1. Descomprime el ZIP.
+2. Sube la carpeta completa a Netlify Drop: https://app.netlify.com/drop
+3. El sitio incluye catálogo inicial de estabilizadores APlus y consultas por WhatsApp.
+4. Los precios y stock no se publican porque deben confirmarse con la empresa.
